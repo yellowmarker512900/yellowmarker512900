@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./Neon%20Anime%20Girl%20with%20Zero%20Sugar%20Can-4.png" width="100%" alt="Neon purple and cyan ASCII-style anime artwork" />
+<img src="./yumiko.png" width="100%" alt="Neon purple and cyan ASCII-style anime artwork" />
 
 ### hey, welcome to my corner of GitHub ✦
 
@@ -15,7 +15,7 @@ I'm into software development, cybersecurity, privacy, local-first tech, AI, UI/
 I also like to min-max things: get as much as possible out of a simple, well-thought-out solution. That applies to code, performance, interfaces and workflows. Unnecessary bloat isn't really my thing.
 
 <div align="center">
-<img src="./Anime%20Warrior%20with%20Monster%20Energy%20Can-3.png" width="420" alt="ASCII-style anime portrait with a Monster Energy can" />
+<img src="./a.png" width="420" alt="ASCII-style anime portrait with a Monster Energy can" />
 </div>
 
 ### Things I keep coming back to
